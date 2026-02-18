@@ -1,0 +1,10 @@
+application_id,person_name,district,block,halka,mauja,officer_name,application_date,status
+1001,Ramesh Kumar,Muzaffarpur,Kanti,Halka1,MaujaA,Rajesh Kumar,2025-01-01,Pending
+1002,Sita Devi,Muzaffarpur,Kanti,Halka2,MaujaB,Anita Singh,2025-01-05,Approved
+1003,Amit Kumar,Muzaffarpur,Bochaha,Halka3,MaujaC,Rahul Verma,2025-01-10,Pending
+1004,Pooja Kumari,Muzaffarpur,Kanti,Halka1,MaujaA,Rajesh Kumar,2025-01-15,Rejected
+1005,Sunil Kumar,Muzaffarpur,Bochaha,Halka3,MaujaC,Rahul Verma,2025-01-20,Pending
+1006,Geeta Devi,Muzaffarpur,Kanti,Halka2,MaujaB,Anita Singh,2025-01-25,Approved
+1007,Manoj Kumar,Muzaffarpur,Kanti,Halka1,MaujaA,Rajesh Kumar,2025-01-28,Pending
+
+
